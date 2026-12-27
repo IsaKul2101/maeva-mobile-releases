@@ -10,6 +10,13 @@
       "localizedDescription": "Maeva Mobile-Client (Leseliste, Foto-Upload) für das iPhone.",
       "versions": [
         {
+          "version": "1.0.42",
+          "buildVersion": "42",
+          "date": "2026-12-27T11:52:11Z",
+          "downloadURL": "https://github.com/IsaKul2101/maeva-mobile-releases/releases/download/v42/MaevaMobile.ipa",
+          "size": 2945857
+        },
+        {
           "version": "1.0.40",
           "buildVersion": "40",
           "date": "2026-12-27T11:44:19Z",
